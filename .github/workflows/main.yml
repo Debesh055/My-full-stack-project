@@ -14,7 +14,7 @@ jobs:
 
    steps:
      - name: checkout repository
-       uses: actions/checkout@v4.4.0
+       uses: actions/checkout@v6.1.0
      - name: install dipendency
        run: npm install
      - name: Build next js app
