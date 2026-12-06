@@ -1,0 +1,27 @@
+name: diploy next js app
+
+on: 
+ push:
+   branches: [main]
+
+jobs:
+  build:
+   runs-on: ubuntu-latest
+
+   concurrency:
+     group: Diploy
+     cancel-in-progress: true
+
+   steps:
+     - name: checkout repository
+       uses: actions/checkout@v4.4.0
+     - name: install dipendency
+       run: npm install
+     - name: Build next js app
+       run: npm run build
+     - name: Diploy
+       run:  echo "diploy sucessfull"
+      
+     
+     
+       
