@@ -1,7 +1,7 @@
 //logout.js
 
 
-import { useState } from "react";
+import React from 'react';
 
 function logout(){
     return(
